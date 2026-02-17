@@ -1,0 +1,22 @@
+[run]
+source = .
+omit = 
+    */migrations/*
+    */tests.py
+    */tests/*
+    */__pycache__/*
+    */venv/*
+    */env/*
+    manage.py
+    config/wsgi.py
+    config/asgi.py
+
+[report]
+exclude_lines =
+    pragma: no cover
+    def __repr__
+    raise AssertionError
+    raise NotImplementedError
+    if __name__ == .__main__.:
+    if TYPE_CHECKING:
+    @abstractmethod
